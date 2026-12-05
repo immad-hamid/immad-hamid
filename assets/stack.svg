@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="276" viewBox="0 0 880 276" role="img" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+<style>
+  .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace} .h{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif} .t{fill:#fafafa} .m{fill:#a3a3a3} .d{fill:#666666}
+  @keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
+  @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+  .star{animation:twinkle var(--d,4s) ease-in-out infinite}
+  .rise{animation:rise .8s ease-out both}
+  .pulse{animation:pulse 2s ease-in-out infinite}
+  
+</style>
+<defs>
+  <linearGradient id="brand" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#d4d4d4"/><stop offset="1" stop-color="#8a8a8a"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy="0" r=".8"><stop offset="0" stop-color="#fb923c" stop-opacity=".18"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#262626" stroke-opacity=".45" stroke-width=".6"/></pattern>
+</defs>
+<rect x=".5" y=".5" width="879" height="275" rx="14" fill="#0a0a0a" stroke="#262626"/>
+
+  <text x="40" y="36" font-size="11" letter-spacing="2" class="mono" fill="#fb923c">● 04 / STACK</text>
+  <text x="840" y="36" text-anchor="end" font-size="11" letter-spacing="1" class="mono d">TYPESCRIPT EVERYWHERE</text><text x="40" y="79" font-size="15" font-weight="650" class="t">Frontend</text>
+      <text x="40" y="96" font-size="10" letter-spacing=".8" class="mono" fill="#a3a3a3">web apps</text><g class="rise" style="animation-delay:0s"><rect x="200" y="64" width="71" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="235.5" y="85" text-anchor="middle" font-size="12.5" class="t">Angular</text></g><g class="rise" style="animation-delay:0.06s"><rect x="281" y="64" width="57" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="309.5" y="85" text-anchor="middle" font-size="12.5" class="t">React</text></g><g class="rise" style="animation-delay:0.12s"><rect x="348" y="64" width="92" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="394" y="85" text-anchor="middle" font-size="12.5" class="t">TypeScript</text></g><g class="rise" style="animation-delay:0.18s"><rect x="450" y="64" width="50" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="475" y="85" text-anchor="middle" font-size="12.5" class="t">RxJS</text></g><g class="rise" style="animation-delay:0.24s"><rect x="510" y="64" width="155" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="587.5" y="85" text-anchor="middle" font-size="12.5" class="t">Redux / React Query</text></g>
+      <line x1="40" y1="111" x2="840" y2="111" stroke="#262626" stroke-dasharray="2 4"/><text x="40" y="141" font-size="15" font-weight="650" class="t">Backend</text>
+      <text x="40" y="158" font-size="10" letter-spacing=".8" class="mono" fill="#a3a3a3">apis &amp; data</text><g class="rise" style="animation-delay:0.15s"><rect x="200" y="126" width="64" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="232" y="147" text-anchor="middle" font-size="12.5" class="t">NestJS</text></g><g class="rise" style="animation-delay:0.21s"><rect x="274" y="126" width="71" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="309.5" y="147" text-anchor="middle" font-size="12.5" class="t">Node.js</text></g><g class="rise" style="animation-delay:0.27s"><rect x="355" y="126" width="92" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="401" y="147" text-anchor="middle" font-size="12.5" class="t">PostgreSQL</text></g><g class="rise" style="animation-delay:0.32999999999999996s"><rect x="457" y="126" width="85" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="499.5" y="147" text-anchor="middle" font-size="12.5" class="t">REST APIs</text></g>
+      <line x1="40" y1="173" x2="840" y2="173" stroke="#262626" stroke-dasharray="2 4"/><text x="40" y="203" font-size="15" font-weight="650" class="t">AI &amp; tooling</text>
+      <text x="40" y="220" font-size="10" letter-spacing=".8" class="mono" fill="#a3a3a3">daily drivers</text><g class="rise" style="animation-delay:0.3s"><rect x="200" y="188" width="99" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="249.5" y="209" text-anchor="middle" font-size="12.5" class="t">Claude Code</text></g><g class="rise" style="animation-delay:0.36s"><rect x="309" y="188" width="57" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="337.5" y="209" text-anchor="middle" font-size="12.5" class="t">Codex</text></g><g class="rise" style="animation-delay:0.42s"><rect x="376" y="188" width="71" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="411.5" y="209" text-anchor="middle" font-size="12.5" class="t">ChatGPT</text></g><g class="rise" style="animation-delay:0.48s"><rect x="457" y="188" width="43" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="478.5" y="209" text-anchor="middle" font-size="12.5" class="t">MCP</text></g><g class="rise" style="animation-delay:0.54s"><rect x="510" y="188" width="120" height="32" rx="8" fill="#141414" stroke="#262626"/><text x="570" y="209" text-anchor="middle" font-size="12.5" class="t">GitHub Actions</text></g>
+      
+</svg>

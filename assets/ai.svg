@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="510" viewBox="0 0 880 510" role="img" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+<style>
+  .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace} .h{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif} .t{fill:#fafafa} .m{fill:#a3a3a3} .d{fill:#666666}
+  @keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
+  @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+  .star{animation:twinkle var(--d,4s) ease-in-out infinite}
+  .rise{animation:rise .8s ease-out both}
+  .pulse{animation:pulse 2s ease-in-out infinite}
+  @keyframes spin{to{transform:rotate(360deg)}} @keyframes dash{to{stroke-dashoffset:-32}}
+    .orbit{transform-origin:225px 232px;animation:spin 40s linear infinite} .orbit2{transform-origin:225px 232px;animation:spin 25s linear infinite reverse}
+    .flow{animation:dash 1.6s linear infinite}
+</style>
+<defs>
+  <linearGradient id="brand" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#d4d4d4"/><stop offset="1" stop-color="#8a8a8a"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy="0" r=".8"><stop offset="0" stop-color="#fb923c" stop-opacity=".18"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#262626" stroke-opacity=".45" stroke-width=".6"/></pattern>
+</defs>
+<rect x=".5" y=".5" width="879" height="509" rx="14" fill="#0a0a0a" stroke="#262626"/>
+
+  <rect x="1" y="1" width="878" height="508" rx="13" fill="url(#grid)" opacity=".5"/>
+  <circle class="star" style="--d:6.2s;animation-delay:-0.6s" cx="155.9" cy="153.7" r="0.52" fill="#fafafa"/><circle class="star" style="--d:3.2s;animation-delay:-3.8s" cx="0.7" cy="315.8" r="1.26" fill="#fafafa"/><circle class="star" style="--d:3.1s;animation-delay:-5.0s" cx="177.0" cy="339.7" r="1.18" fill="#fafafa"/><circle class="star" style="--d:3.9s;animation-delay:-3.8s" cx="282.9" cy="181.1" r="0.34" fill="#fafafa"/><circle class="star" style="--d:4.6s;animation-delay:-2.3s" cx="109.6" cy="323.0" r="1.19" fill="#fafafa"/><circle class="star" style="--d:6.4s;animation-delay:-2.5s" cx="111.4" cy="330.9" r="1.26" fill="#fb923c"/><circle class="star" style="--d:7.9s;animation-delay:-3.5s" cx="360.7" cy="308.3" r="1.14" fill="#fafafa"/><circle class="star" style="--d:3.8s;animation-delay:-4.2s" cx="313.3" cy="147.0" r="1.25" fill="#fafafa"/><circle class="star" style="--d:7.1s;animation-delay:-0.2s" cx="359.0" cy="194.1" r="1.18" fill="#fafafa"/><circle class="star" style="--d:7.1s;animation-delay:-3.1s" cx="86.0" cy="47.7" r="0.94" fill="#fb923c"/><circle class="star" style="--d:5.8s;animation-delay:-2.3s" cx="380.8" cy="308.4" r="0.53" fill="#fafafa"/><circle class="star" style="--d:4.9s;animation-delay:-2.5s" cx="236.8" cy="287.9" r="0.87" fill="#fafafa"/><circle class="star" style="--d:4.3s;animation-delay:-3.1s" cx="309.5" cy="294.6" r="0.63" fill="#fafafa"/><circle class="star" style="--d:6.0s;animation-delay:-2.9s" cx="412.8" cy="227.6" r="0.65" fill="#fafafa"/><circle class="star" style="--d:3.6s;animation-delay:-1.7s" cx="251.3" cy="93.3" r="0.53" fill="#fafafa"/><circle class="star" style="--d:4.7s;animation-delay:-2.0s" cx="384.8" cy="252.6" r="0.73" fill="#fafafa"/><circle class="star" style="--d:4.9s;animation-delay:-0.5s" cx="68.1" cy="57.5" r="0.82" fill="#fafafa"/><circle class="star" style="--d:7.2s;animation-delay:-1.4s" cx="177.6" cy="191.0" r="0.41" fill="#fafafa"/><circle class="star" style="--d:4.0s;animation-delay:-3.0s" cx="53.5" cy="107.0" r="0.78" fill="#fafafa"/><circle class="star" style="--d:7.3s;animation-delay:-3.4s" cx="331.7" cy="299.0" r="0.84" fill="#fafafa"/><circle class="star" style="--d:5.9s;animation-delay:-4.8s" cx="274.5" cy="283.0" r="1.28" fill="#fafafa"/><circle class="star" style="--d:4.5s;animation-delay:-4.3s" cx="437.7" cy="52.4" r="0.41" fill="#fb923c"/><circle class="star" style="--d:5.7s;animation-delay:-3.9s" cx="318.3" cy="220.4" r="0.56" fill="#fafafa"/><circle class="star" style="--d:7.8s;animation-delay:-1.5s" cx="357.2" cy="265.4" r="0.94" fill="#fafafa"/><circle class="star" style="--d:6.5s;animation-delay:-3.4s" cx="323.3" cy="209.9" r="0.98" fill="#fafafa"/><circle class="star" style="--d:6.4s;animation-delay:-2.8s" cx="310.8" cy="363.7" r="1.23" fill="#fafafa"/><circle class="star" style="--d:3.1s;animation-delay:-4.3s" cx="277.2" cy="227.3" r="0.78" fill="#fafafa"/><circle class="star" style="--d:7.7s;animation-delay:-2.9s" cx="429.6" cy="141.6" r="1.12" fill="#fafafa"/><circle class="star" style="--d:5.2s;animation-delay:-0.2s" cx="87.2" cy="119.9" r="0.79" fill="#fafafa"/><circle class="star" style="--d:4.5s;animation-delay:-3.1s" cx="343.6" cy="317.3" r="0.39" fill="#fafafa"/><circle class="star" style="--d:4.8s;animation-delay:-2.2s" cx="139.6" cy="135.7" r="0.38" fill="#fafafa"/><circle class="star" style="--d:6.1s;animation-delay:-4.5s" cx="221.8" cy="219.4" r="0.78" fill="#fb923c"/><circle class="star" style="--d:6.2s;animation-delay:-2.0s" cx="203.5" cy="314.7" r="1.38" fill="#fafafa"/><circle class="star" style="--d:7.2s;animation-delay:-0.6s" cx="23.2" cy="134.5" r="0.33" fill="#fafafa"/><circle class="star" style="--d:3.7s;animation-delay:-3.8s" cx="293.2" cy="113.1" r="0.60" fill="#fafafa"/>
+  <text x="40" y="36" font-size="11" letter-spacing="2" class="mono" fill="#fb923c">● 02 / AI-NATIVE ENGINEERING</text>
+  <g transform="translate(840 31)"><rect x="-104" y="-12" width="104" height="22" rx="11" fill="none" stroke="#fb923c" stroke-opacity=".5"/><circle cx="-90" cy="-1" r="3.5" fill="#fb923c" class="pulse"/><text x="-12" y="3" text-anchor="end" font-size="10.5" class="mono" fill="#fb923c">Daily driver</text></g>
+  <circle cx="225" cy="232" r="140" fill="none" stroke="#262626" stroke-dasharray="1 7" stroke-width="2" class="orbit"/>
+  <circle cx="225" cy="232" r="94" fill="none" stroke="#fb923c" stroke-opacity=".25" stroke-dasharray="40 14" class="orbit2"/>
+  <circle cx="225" cy="232" r="70" fill="#fb923c" opacity=".07" class="pulse"/>
+  <line x1="225" y1="232" x2="225.0" y2="92.0" stroke="#fb923c" stroke-opacity=".35" stroke-dasharray="3 5" class="flow" style="animation-delay:-0s"/>
+      <g class="rise" style="animation-delay:0.3s"><rect x="174.7" y="80.0" width="100.6" height="24" rx="12" fill="#111111" stroke="#262626"/>
+      <circle cx="185.7" cy="92.0" r="3" fill="#fb923c" class="pulse" style="animation-delay:0s"/>
+      <text x="232.0" y="96.0" text-anchor="middle" font-size="11" class="t">Claude Code</text></g><line x1="225" y1="232" x2="324.0" y2="133.0" stroke="#fb923c" stroke-opacity=".35" stroke-dasharray="3 5" class="flow" style="animation-delay:-0.4s"/>
+      <g class="rise" style="animation-delay:0.4s"><rect x="280.3" y="121.0" width="87.4" height="24" rx="12" fill="#111111" stroke="#262626"/>
+      <circle cx="291.3" cy="133.0" r="3" fill="#fb923c" class="pulse" style="animation-delay:0.3s"/>
+      <text x="331.0" y="137.0" text-anchor="middle" font-size="11" class="t">Figma MCP</text></g><line x1="225" y1="232" x2="365.0" y2="232.0" stroke="#fb923c" stroke-opacity=".35" stroke-dasharray="3 5" class="flow" style="animation-delay:-0.8s"/>
+      <g class="rise" style="animation-delay:0.5s"><rect x="311.4" y="220.0" width="107.19999999999999" height="24" rx="12" fill="#111111" stroke="#262626"/>
+      <circle cx="322.4" cy="232.0" r="3" fill="#fb923c" class="pulse" style="animation-delay:0.6s"/>
+      <text x="372.0" y="236.0" text-anchor="middle" font-size="11" class="t">DevTools MCP</text></g><line x1="225" y1="232" x2="324.0" y2="331.0" stroke="#fb923c" stroke-opacity=".35" stroke-dasharray="3 5" class="flow" style="animation-delay:-1.2000000000000002s"/>
+      <g class="rise" style="animation-delay:0.6000000000000001s"><rect x="290.2" y="319.0" width="67.6" height="24" rx="12" fill="#111111" stroke="#262626"/>
+      <circle cx="301.2" cy="331.0" r="3" fill="#fb923c" class="pulse" style="animation-delay:0.8999999999999999s"/>
+      <text x="331.0" y="335.0" text-anchor="middle" font-size="11" class="t">GitHub</text></g><line x1="225" y1="232" x2="225.0" y2="372.0" stroke="#fb923c" stroke-opacity=".35" stroke-dasharray="3 5" class="flow" style="animation-delay:-1.6s"/>
+      <g class="rise" style="animation-delay:0.7s"><rect x="194.5" y="360.0" width="61" height="24" rx="12" fill="#111111" stroke="#262626"/>
+      <circle cx="205.5" cy="372.0" r="3" fill="#fb923c" class="pulse" style="animation-delay:1.2s"/>
+      <text x="232.0" y="376.0" text-anchor="middle" font-size="11" class="t">Slack</text></g><line x1="225" y1="232" x2="126.0" y2="331.0" stroke="#fb923c" stroke-opacity=".35" stroke-dasharray="3 5" class="flow" style="animation-delay:-2s"/>
+      <g class="rise" style="animation-delay:0.8s"><rect x="75.7" y="319.0" width="100.6" height="24" rx="12" fill="#111111" stroke="#262626"/>
+      <circle cx="86.7" cy="331.0" r="3" fill="#fb923c" class="pulse" style="animation-delay:1.5s"/>
+      <text x="133.0" y="335.0" text-anchor="middle" font-size="11" class="t">Apps Script</text></g><line x1="225" y1="232" x2="85.0" y2="232.0" stroke="#fb923c" stroke-opacity=".35" stroke-dasharray="3 5" class="flow" style="animation-delay:-2.4000000000000004s"/>
+      <g class="rise" style="animation-delay:0.9000000000000001s"><rect x="47.9" y="220.0" width="74.19999999999999" height="24" rx="12" fill="#111111" stroke="#262626"/>
+      <circle cx="58.9" cy="232.0" r="3" fill="#fb923c" class="pulse" style="animation-delay:1.7999999999999998s"/>
+      <text x="92.0" y="236.0" text-anchor="middle" font-size="11" class="t">ChatGPT</text></g><line x1="225" y1="232" x2="126.0" y2="133.0" stroke="#fb923c" stroke-opacity=".35" stroke-dasharray="3 5" class="flow" style="animation-delay:-2.8000000000000003s"/>
+      <g class="rise" style="animation-delay:1s"><rect x="95.5" y="121.0" width="61" height="24" rx="12" fill="#111111" stroke="#262626"/>
+      <circle cx="106.5" cy="133.0" r="3" fill="#fb923c" class="pulse" style="animation-delay:2.1s"/>
+      <text x="133.0" y="137.0" text-anchor="middle" font-size="11" class="t">Codex</text></g>
+  <circle cx="225" cy="232" r="48" fill="#111111" stroke="#fb923c"/>
+  <g transform="translate(213 206)" fill="none" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/><circle cx="12" cy="12" r="2"/></g>
+  <text x="225" y="246" text-anchor="middle" font-size="12" font-weight="700" fill="url(#brand)">AI Agents</text>
+  <text x="225" y="260" text-anchor="middle" font-size="7" letter-spacing=".3" class="mono d">MULTI-AGENT</text>
+  <g><rect x="470" y="70" width="370" height="248" rx="10" fill="#111111" stroke="#262626"/>
+    <circle cx="486" cy="86" r="3.5" fill="#262626"/><circle cx="498" cy="86" r="3.5" fill="#262626"/><circle cx="510" cy="86" r="3.5" fill="#262626"/>
+    <text x="526" y="90" font-size="10.5" class="mono d">agent.log</text>
+    <circle cx="766" cy="86" r="3" fill="#fb923c" class="pulse"/><text x="824" y="90" text-anchor="end" font-size="10.5" class="mono" fill="#fb923c">streaming</text>
+    <line x1="470" y1="100" x2="840" y2="100" stroke="#262626"/>
+    <text x="488" y="122" font-size="11.5" class="mono t"><tspan fill="#fb923c">$&#160;</tspan>claude &quot;build the invoice export from Figma&quot;</text>
+    <g class="rise" style="animation-delay:1s"><circle cx="490" cy="132" r="3" fill="#fb923c"/>
+      <text x="502" y="136" font-size="11.5" class="mono t">mcp.figma</text>
+      <text x="620" y="136" font-size="11.5" class="mono m">read frames</text>
+      <text x="822" y="136" text-anchor="end" font-size="11.5" class="mono" fill="#fb923c">ok</text></g><g class="rise" style="animation-delay:1.35s"><circle cx="490" cy="156" r="3" fill="#fb923c"/>
+      <text x="502" y="160" font-size="11.5" class="mono t">plan</text>
+      <text x="620" y="160" font-size="11.5" class="mono m">5 tasks</text>
+      <text x="822" y="160" text-anchor="end" font-size="11.5" class="mono" fill="#fb923c">ready</text></g><g class="rise" style="animation-delay:1.7s"><circle cx="490" cy="180" r="3" fill="#fb923c"/>
+      <text x="502" y="184" font-size="11.5" class="mono t">code</text>
+      <text x="620" y="184" font-size="11.5" class="mono m">angular + nestjs</text>
+      <text x="822" y="184" text-anchor="end" font-size="11.5" class="mono" fill="#fb923c">done</text></g><g class="rise" style="animation-delay:2.05s"><circle cx="490" cy="204" r="3" fill="#fb923c"/>
+      <text x="502" y="208" font-size="11.5" class="mono t">mcp.devtools</text>
+      <text x="620" y="208" font-size="11.5" class="mono m">verify in browser</text>
+      <text x="822" y="208" text-anchor="end" font-size="11.5" class="mono" fill="#fb923c">pass</text></g><g class="rise" style="animation-delay:2.4s"><circle cx="490" cy="228" r="3" fill="#fb923c"/>
+      <text x="502" y="232" font-size="11.5" class="mono t">codex review</text>
+      <text x="620" y="232" font-size="11.5" class="mono m">second opinion</text>
+      <text x="822" y="232" text-anchor="end" font-size="11.5" class="mono" fill="#fb923c">pass</text></g><g class="rise" style="animation-delay:2.75s"><circle cx="490" cy="252" r="3" fill="#fb923c"/>
+      <text x="502" y="256" font-size="11.5" class="mono t">gh pr create</text>
+      <text x="620" y="256" font-size="11.5" class="mono m">feature branch</text>
+      <text x="822" y="256" text-anchor="end" font-size="11.5" class="mono" fill="#fb923c">open</text></g><g class="rise" style="animation-delay:3.0999999999999996s"><circle cx="490" cy="276" r="3" fill="#fb923c"/>
+      <text x="502" y="280" font-size="11.5" class="mono t">pr-bot</text>
+      <text x="620" y="280" font-size="11.5" class="mono m">summary → slack</text>
+      <text x="822" y="280" text-anchor="end" font-size="11.5" class="mono" fill="#fb923c">posted</text></g></g>
+  <g class="rise" style="animation-delay:0.2s"><rect x="40" y="392" width="191" height="98" rx="10" fill="#141414" stroke="#262626"/>
+      <g transform="translate(54 406)" fill="none" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></g>
+      <text x="80" y="423" font-size="12.5" font-weight="650" class="t">Claude Code + Codex</text>
+      <text x="54" y="445" font-size="10.5" class="m">Agentic coding from the CLI,</text><text x="54" y="460" font-size="10.5" class="m">with Codex as a second</text><text x="54" y="475" font-size="10.5" class="m">reviewer before merge.</text></g><g class="rise" style="animation-delay:0.30000000000000004s"><rect x="243" y="392" width="191" height="98" rx="10" fill="#141414" stroke="#262626"/>
+      <g transform="translate(257 406)" fill="none" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6M15 2v6M6 8h12v3a6 6 0 0 1-12 0V8ZM12 17v5"/></g>
+      <text x="283" y="423" font-size="12.5" font-weight="650" class="t">MCP servers</text>
+      <text x="257" y="445" font-size="10.5" class="m">Figma and Chrome DevTools MCP</text><text x="257" y="460" font-size="10.5" class="m">wired into Claude Code, Codex</text><text x="257" y="475" font-size="10.5" class="m">and Copilot.</text></g><g class="rise" style="animation-delay:0.4s"><rect x="446" y="392" width="191" height="98" rx="10" fill="#141414" stroke="#262626"/>
+      <g transform="translate(460 406)" fill="none" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></g>
+      <text x="486" y="423" font-size="12.5" font-weight="650" class="t">PR Summary Bot</text>
+      <text x="460" y="445" font-size="10.5" class="m">Every GitHub PR summarised and</text><text x="460" y="460" font-size="10.5" class="m">posted to Slack automatically.</text></g><g class="rise" style="animation-delay:0.5s"><rect x="649" y="392" width="191" height="98" rx="10" fill="#141414" stroke="#262626"/>
+      <g transform="translate(663 406)" fill="none" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></g>
+      <text x="689" y="423" font-size="12.5" font-weight="650" class="t">ChatGPT + scripts</text>
+      <text x="663" y="445" font-size="10.5" class="m">ChatGPT for research and</text><text x="663" y="460" font-size="10.5" class="m">specs; Node.js FBR automation</text><text x="663" y="475" font-size="10.5" class="m">and Apps Script tools.</text></g>
+</svg>
