@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://github.com/immad-hamid">GitHub</a> &nbsp;·&nbsp; <a href="https://rupeecraft.com">Rupee Craft</a></p>
 
-### Frontend-first, full stack by design.
+### Full stack, by design.
 
 <p align="center"><img src="./assets/about.svg" width="100%" alt="About: Full stack, end to end, Angular & React, NestJS + PostgreSQL, AI-native workflow, Built Rupee Craft, Automation everywhere"/></p>
 
