@@ -20,7 +20,7 @@
 
 ### Showing up, every week.
 
-<p align="center"><img src="./assets/activity.svg" width="100%" alt="901 contributions in the last year across GitHub + Bitbucket"/></p>
+<p align="center"><img src="./assets/activity.svg" width="100%" alt="906 contributions in the last year across GitHub + Bitbucket"/></p>
 
 <details>
 <summary>Plain-text résumé · same profile as text, for search engines, screen readers and copy-paste</summary>
@@ -42,4 +42,4 @@ Karachi, PK (UTC+5) · building since 2018
 - **AI & tooling:** Claude Code, Codex, ChatGPT, MCP, GitHub Actions
 </details>
 
-<sub>Panels are generated from GitHub + Bitbucket activity and refreshed daily.</sub>
+<sub>Panels are generated from GitHub + Bitbucket activity and refreshed weekly.</sub>
