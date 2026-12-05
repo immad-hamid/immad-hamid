@@ -20,7 +20,7 @@
 
 ### Showing up, every week.
 
-<p align="center"><img src="./assets/activity.svg" width="100%" alt="899 contributions in the last year across GitHub + Bitbucket"/></p>
+<p align="center"><img src="./assets/activity.svg" width="100%" alt="901 contributions in the last year across GitHub + Bitbucket"/></p>
 
 <details>
 <summary>Plain-text résumé · same profile as text, for search engines, screen readers and copy-paste</summary>
